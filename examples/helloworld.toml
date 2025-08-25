@@ -1,0 +1,13 @@
+
+[head]
+label = "Hello World Example Form"
+
+[[entries]]
+name = "receiver"
+label = "Whom to greet"
+default = "world"
+placeholder = "w.o.r.l.d"
+
+[submit]
+type = "Button"
+label = "Greet"
